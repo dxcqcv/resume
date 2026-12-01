@@ -1,12 +1,12 @@
 {
   "data_lang": "en",
-  "title": "Roy Shang's CV",
+  "title": "Shang Wenlong's Resume",
   "info": {
-    "name": "Roy Shang",
-    "title": "Senior Frontend Developer",
+    "name": "Shang Wenlong",
+    "title": "Senior AI Development Engineer, focusing on AI Large Model Application, RAG Knowledge Base and Intelligent Agent Development",
     "contact": {
       "birthday-cake": "1984-11-04",
-      "phone": "18918046351",
+      "phone": "+86 18918046351",
       "email": "dxcqcv@gmail.com",
       "github": "https://github.com/dxcqcv",
       "file-word-o": {
@@ -22,175 +22,188 @@
   "personal": [
     {
       "description": [
-        "Proficient in React and Next.js, skilled in Vue.js and Tailwind CSS for front-end development.",
-        "Proficient in Node.js, experienced in building backend services and RESTful APIs with Express, Koa2, Redis, MongoDB and MySQL.",
-        "Familiar with Taro, UniApp, native WeChat Mini Program and React Native, capable of multi-terminal development and mini program performance optimization.",
-        "Skilled in Three.js, R3F and shader programming, experienced in large-screen data visualization and 3D interactive development.",
-        "Adept at building front-end engineering systems with TypeScript, Redux, Mobx, TanStack Query, Husky, ESLint, Prettier and Jest.",
-        "Proficient in troubleshooting and debugging with Whistle, solid capability for front-end quality assurance.",
-        "Experienced in low-code platform development, component architecture design, module splitting and cross-project component reuse.",
-        "Capable of agile development, technical solution design, cross-department requirement alignment and technical sharing.",
-        "Basic knowledge of web security including XSS, CSRF and SQL injection, familiar with Git team collaboration."
+        "Energetic, responsible for the full-process demand alignment, software development, testing and release, and user feedback: 1. Assist product managers and clients in discussing the feasibility of requirement solutions and provide the best technical implementation plan; 2. Quickly complete front-end + back-end functions based on requirements; 3. Test the overall functionality, feed back issues, and make rapid modifications and adjustments to ensure quality; 4. Conduct gray release to collect user feedback, and fully release after customer satisfaction.",
+        "Strong communication skills, deep understanding of customers' demand pain points, and provision of the best user experience solutions, accumulated into reusable technical capabilities: 1. Transform customers' raw requirements into executable and implementable technical solutions; 2. Gain insight into the real pain points behind customers' raw requirements; 3. Abstract commonalities in requirements and accumulate them into reusable technical capabilities.",
+        "Possess methodology for building a full-link product system, able to construct systems, and with migration capability: 1. Select technologies based on requirement types; 2. Split different modules to realize synchronous development and agile development of functions; 3. Select front-end and back-end technologies and database tools to adapt to different scenarios; 4. Build test environments to ensure product quality.",
+        "Cheerful and conscientious personality, strong pressure resistance, efficient communication and cooperation with the team, and a wide network of top programmer contacts: 1. Good at collaborating with customers, products and other teams to jointly develop high-quality products; 2. Have many programmer friends in major tech companies and frequently exchange the latest technologies; 3. Ensure project progress and quality, and can withstand project pressure.",
+        "Comprehensive technical skills, quickly and proficiently mastering cutting-edge technologies such as AI: 1. Front-end technologies involved: Next.js, React, Vue, Angular, Tailwind CSS, TypeScript, Three.js, Taro.js, web3.js, Solidity, WebRTC, React Query; 2. Back-end technologies involved: Node.js, NestJS, Java Spring, PHP WordPress, Python FastAPI, MySQL, PostgreSQL, Redis, Nginx, Docker, MongoDB; 3. AI technologies involved: RAG, Agent, Hermes, openClaw, LangChain, LangGraph, tools, MCP; 4. Multi-platform technologies involved: React Native, Android."
       ]
     }
   ],
   "education": [
     {
-      "time": "Sep 2014 - Dec 2016",
-      "major": "Computer Information Management, Fudan University (Self-taught Bachelor, verifiable on Xuexin.cn)",
-      "language": "PETS-3"
+      "time": "2016.12 - 2017.6 Fudan University",
+      "major": "Computer Information Management | Bachelor's Degree",
+      "language": "PETS-3 (basic reading, writing, and communication skills)"
     },
     {
-      "time": "Dec 2016 - Jun 2017",
-      "major": "Bachelor's Degree, Computer Information Management, Fudan University"
+      "time": "2014.9 - 2016.12 Fudan University",
+      "major": "Computer Information Management | Undergraduate (Self-taught examination, verifiable on CHSI)"
     }
   ],
   "projects": [
     {
-      "name": "Low-Code Framework Component Enhancement",
+      "name": "Multi-view AI Image Generation Platform",
       "description": [
-        "Built configurable low-code platforms for enterprise marketing campaigns and internal management systems. Extracted 12 core business components from requirements of over 50 clients. Implemented permission control and data linkage based on Next.js, NextAuth and React Query, and developed backend APIs with Node.js. Helped 3 business departments build more than 80 pages, shortened development cycle from 15 days to 5 days and improved efficiency by 67%. Tech stack: Next.js, NextAuth, React Query, TypeScript, Tailwind CSS, Node.js"
+        "Tech Stack: Next.js 14, TypeScript, FastAPI, Python, SQLAlchemy, MySQL, Redis, Docker Compose, Nginx, GLM-4V, DeepSeek, GLM-Image",
+        "Project Background: Based on the existing Next.js + FastAPI basic scaffold, refactored and developed a multi-view AI image generation platform benchmarked against Lovart. It supports users uploading images and then, through custom camera elevation and azimuth angles, automatically generating brand-new images from arbitrary viewpoints, realizing a three-dimensional exploratory creative experience.",
+        "Project Responsibilities: Took full-stack responsibility for business process design, AI asynchronous pipeline construction, front-end interaction self-development, containerized deployment, and production issue fixing, independently completing the full product loop.",
+        "Core Work - Back-end architecture design: Developed with modular layering based on FastAPI, persisted task and image data through MySQL, and cached status with Redis; encapsulated standardized REST interfaces, implemented strong parameter validation with Pydantic v2, and realized asynchronous scheduling of AI tasks relying on BackgroundTasks.",
+        "Core Work - Three-stage AI generation pipeline: Built an end-to-end pipeline of \"GLM-4V visual content understanding → DeepSeek viewpoint prompt optimization → GLM-Image high-definition image generation,\" automatically parsing image subject, style, and lighting and generating viewpoint-oriented high-quality generation instructions.",
+        "Core Work - Front-end self-developed interaction: Implemented a state-machine-driven page flow based on Next.js + TS; self-developed an SVG circular orbit controller supporting precise adjustment of 0°–360° azimuth and -90°–90° elevation, paired with preset viewpoints, skeleton-screen loading, and history switching to optimize the creative interaction experience.",
+        "Core Work - Engineering deployment implementation: Nginx reverse proxy solved cross-domain and large-file upload issues; Docker Compose was used to uniformly orchestrate the full-stack services, solving domestic deployment timeouts through image acceleration and offline dependencies, and fixing production issues such as database password compatibility and model invocation exceptions.",
+        "Project Results: Fully ran through the business loop of \"upload - viewpoint adjustment - AI generation - preview and download\"; realized automatic generation of 1280×1280 high-definition multi-view images; the platform supports one-click containerized deployment, with seamless unification of development/production environments, and the interaction experience benchmarks mature industry products."
       ]
     },
     {
-      "name": "Appointment Service Componentization",
+      "name": "AI-Powered Psychological Counseling Application Platform (2026.02 - 2026.07)",
+      "demo": "https://z60oqgr0nqpn.tianacloud.site/web/z60oqgr0nqpn/",
       "description": [
-        "Abstracted 18 high-frequency business components and packaged into private NPM packages for reuse across 3 projects with mini program adaptation. Improved business development efficiency by 30%, component reuse rate reached 85% and reduced duplicate code by over 2000 lines. Tech stack: React, TypeScript, NPM Package Management, ESLint+Prettier, Mini Program Adaptation"
+        "Tech Stack: Next.js, React, TypeScript, FastAPI, Redis, MongoDB, vector database, RAG, intelligent Agent, streaming inference, Prompt engineering",
+        "Project Background: Facing the vertical field of mental health, built a one-stop AI psychological counseling platform, providing capabilities such as intelligent Q&A, emotional guidance, interpretation of psychological assessments, multi-turn continuous dialogue, and intelligent counseling Agent, empowering standardized online psychological services.",
+        "Core Work - Streaming dialogue architecture encapsulation: Built a large-model gateway based on FastAPI, thoroughly understood the Token streaming output mechanism, and implemented low-latency typewriter rendering on the front end with Next.js, solving long-dialogue lag and context truncation issues.",
+        "Core Work - Psychology-specific RAG knowledge base: Implemented automatic chunking, vectorization, vector storage, and multi-route recall for psychological literature, assessment question banks, and counseling scripts, optimized ranking logic, and significantly reduced model hallucinations.",
+        "Core Work - Intelligent psychological Agent development: Encapsulated an Agent scheduling service to realize user emotion recognition, demand clarification, tiered counseling guidance, tool invocation, and long-term memory persistence, automatically handling basic counseling dialogues.",
+        "Core Work - Prompt engineering and context optimization: Accumulated standardized role templates for multiple scenarios, adopted a sliding-window context strategy, controlled input length, reduced repetitive output, and improved the professionalism and stability of dialogue.",
+        "Core Work - Component encapsulation and performance optimization: Uniformly encapsulated general AI dialogue components, integrated caching, filtering, and archiving capabilities; through vector retrieval caching, request queue rate limiting, and Redis persistence, reduced response time and model invocation costs.",
+        "Project Results: The platform cumulatively served 50,000+ users, with 12,000 daily dialogue turns on average, and 70% of basic counseling conversations handled autonomously by the AI Agent; knowledge base matching accuracy increased by 72%, and model hallucinations decreased by 65%; standardized components greatly shortened the development cycle for new scenarios by 60%."
       ]
     },
     {
-      "name": "MAC Electronic Greeting Card Mini Program",
+      "name": "Low-Code Framework Component Enhancement (2025.10 - 2026.05)",
       "description": [
-        "Developed mini program for MAC Cosmetics marketing, supporting personalized greeting card creation, voice message and social sharing. Built high-performance animation components with WXS, optimized voice file upload, verification and storage, and synchronized data with brand membership system. Peak DAU exceeded 20000, over 100000 greeting cards were created during the campaign, social sharing conversion rate reached 35% with zero major online failures. Tech stack: Native WeChat Mini Program, WXS Syntax"
+        "Tech Stack: Next.js, NextAuth, React Query, TypeScript, Tailwind CSS, Node.js",
+        "Project Content: For low-code scenarios such as enterprise marketing and internal management, sorted out 50+ common customer requirements and abstracted and accumulated 12 core business components; built a component capability system based on Next.js, implemented fine-grained permission control with NextAuth, unified data linkage and state management through React Query, and developed supporting interfaces with Node.js.",
+        "Project Results: Supported 3 business divisions in rapidly building 80+ business pages, shortened the development cycle of a single scenario from 15 days to 5 days, and improved overall R&D efficiency by 67%."
       ]
     },
     {
-      "name": "Modular Construction Platform",
+      "name": "Appointment Campaign Development",
       "description": [
-        "Developed modular platform based on Vue2, Koa2 and MySQL, implemented drag-and-drop configuration with 20+ business modules, and realized backend data management and page generation via Node.js. Reduced development dependency, improved business efficiency by 50%, and supported more than 400 activities including over 100 mini program pages. Tech stack: Vue2, Vuetify, Axios, Koa2, Objection.js, MySQL, Node.js"
+        "Developed appointment campaign-related interfaces based on Java + SpringBoot, implementing capabilities such as campaign registration, quota validation, and appointment cancellation; the project adopted a microservice architecture, used OpenFeign for remote calls between services, and integrated Nacos for service registration and discovery; cached campaign quotas through Redis to prevent overbooking; introduced Sentinel for service circuit breaking and degradation to ensure the stability of microservice calls, with unified exception handling."
       ]
     },
     {
-      "name": "3D Interactive Official Website (Personal Project)",
+      "name": "MAC Electronic Greeting Card Mini Program (2023.9)",
       "description": [
-        "Built a 3D interactive official website for a large state-owned enterprise with shader effects, text, music embedding and 3D interaction. Tech stack: React, Three.js, R3F"
-      ],
+        "Scenario: Supported the MAC cosmetics brand marketing campaign, providing personalized electronic greeting card creation, voice blessings, and social sharing functions.",
+        "Actions: Used mini program WXS syntax to develop high-performance animation components and realized a hybrid development architecture; overcame the full process of voice upload / validation / storage and optimized the stability of large-file transmission; connected to the brand membership system to achieve data synchronization.",
+        "Results: Peak daily active users 20,000+, cumulative 100,000+ greeting cards generated during the campaign, social sharing conversion rate 35%, and zero major online failures.",
+        "Tech Stack: WeChat Mini Program native development, WXS syntax."
+      ]
+    },
+    {
+      "name": "Real Estate Listing Development",
+      "description": [
+        "Developed core business interfaces such as real estate listings and property details based on Java + SpringBoot, using MyBatis/MyBatis-Plus to operate MySQL; cached hot property data through Redis to optimize list pagination query performance; implemented conditional search, pagination, sorting, and multi-condition filtering; introduced Spring AOP for unified interface logging and exception handling, and used Swagger to generate interface documentation, ensuring stable front-end calls."
+      ]
+    },
+    {
+      "name": "Major Promotion Flash Sale Backend",
+      "description": [
+        "Responsible for Java backend interface development for major promotion flash sales, building services based on SpringBoot + MyBatis; used Redis to preload product inventory and implemented distributed locks to prevent overselling; used RabbitMQ for asynchronous order placement and peak shaving, and Nginx + Guava RateLimiter for multi-level rate limiting; adopted Redisson distributed locks, MySQL transactions + inventory pre-deduction; solved the high-concurrency cache breakdown problem for hot products, supporting ten-thousand-level QPS flash sale requests."
+      ]
+    },
+    {
+      "name": "Modular Building Platform (2017.7 - 2017.10)",
+      "description": [
+        "Scenario: Supported product / operations teams in independently building campaign pages (including H5 and mini program pages).",
+        "Actions: Built a modular platform based on Vue2 + Koa2 + MySQL, abstracted 20+ business modules, and supported drag-and-drop configuration; implemented back-end data management and page generation through Node.js.",
+        "Results: Campaign pages could be built without development participation, improving business efficiency by 50%, and cumulatively supporting 400+ campaign launches (including 100+ mini program campaign pages).",
+        "Tech Stack: Vue2, Vuetify, Axios, Koa2, Objection.js, MySQL, Node.js."
+      ]
+    },
+    {
+      "name": "3D Special Effects Official Website (2023.5)",
       "source": "https://github.com/dxcqcv/abel-portal-source",
-      "demo": "https://dxcqcv.github.io/abel-portal-show/"
+      "demo": "https://dxcqcv.github.io/abel-portal-show/",
+      "description": [
+        "Results: Developed a 3D interactive official website for a large state-owned enterprise, implementing Shader effects, embedded text and music, and 3D interactive operations.",
+        "Tech Stack: React, Three.js, R3F"
+      ]
     },
     {
-      "name": "Online Word to HTML Converter (Personal Project)",
-      "description": [
-        "Supported multi-file drag-and-drop upload, batch conversion and ZIP download, with mini program adaptation solution. Total usage exceeded 1000 times. Built conversion service with Node.js on backend. Tech stack: TypeScript, React, Mammoth, JSZip, Node.js"
-      ],
+      "name": "Online Word to HTML Tool (2022.1)",
       "source": "https://github.com/dxcqcv/word2html",
-      "demo": "https://dxcqcv.github.io/word2html/index.html#/"
-    },
-    {
-      "name": "Dynamic Questionnaire Project",
+      "demo": "https://dxcqcv.github.io/word2html/index.html#/",
       "description": [
-        "Developed dynamic questionnaire and mini program sharing function, supporting over 100000 user participations. Tech stack: React, Node.js"
+        "Results: Supported multi-file drag-and-drop upload, batch conversion, and ZIP download, with cumulative usage 1,000+ times (including mini program adaptation solutions).",
+        "Tech Stack: TypeScript, React, Mammoth, JSZip, Node.js (back-end conversion service)"
       ]
     },
     {
-      "name": "Mini Program WeChat Store Integration",
+      "name": "Other Project Summaries",
       "description": [
-        "Completed multi-framework mini program compatibility and user authorization access for 3 brands. Tech stack: React, Vue, Node.js"
-      ]
-    },
-    {
-      "name": "Inventory Monitoring Dashboard",
-      "description": [
-        "Built real-time data visualization dashboard for 5 warehouses. Tech stack: React, Node.js"
-      ]
-    },
-    {
-      "name": "Customer Service Log Migration",
-      "description": [
-        "Completed serialization and migration of ten-million-level Excel logs with Node.js, Redis and MongoDB, improved overall efficiency by 40%. Tech stack: Node.js, Redis, MongoDB"
+        "Questionnaire Survey Project (2025.3-2025.4): Dynamic questionnaire + mini program sharing function, supporting 100,000+ user participation. Tech Stack: React, Node.js.",
+        "Mini Program Linkage with WeChat Mini Store (2025.2-2025.3): Compatible with multi-framework mini programs, completed new user acquisition authorization for 3 brands. Tech Stack: React, Vue, Node.js.",
+        "Inventory Monitoring Dashboard (2025.1): Real-time data visualization for 5 warehouses. Tech Stack: React, Node.js.",
+        "Customer Service Log Migration (2023.10): Serialization of tens of millions of Excel logs, improving efficiency by 40%. Tech Stack: Node.js, Redis, MongoDB."
       ]
     }
   ],
   "experience": [
     {
-      "place": "Eurasia Consultis International",
-      "start": "Jan 2026",
-      "end": "May 2026",
-      "position": "Frontend Developer",
+      "place": "Langgao Investment Consulting (Shanghai) Co., Ltd.",
+      "start": "2025.10",
+      "end": "2026.10",
+      "position": "Full-Stack Developer",
       "description": [
-        "Developed core components and mini program components for low-code platform with Next.js and Tailwind CSS, built supporting backend services using Node.js. Participated in requirement review and technical solution design. Led 3 iterations of component library, supported over 80 page constructions including 30+ mini program pages, client satisfaction rate reached 92%."
+        "Core Responsibilities: Development and requirement implementation of core components of the low-code platform (including mini program components), construction of Node.js back-end supporting services, customer requirement review, and technical solution design.",
+        "Key Results: Led 3 iterations of the component library, supporting rapid construction of 80+ pages (including 30+ mini program pages), with customer satisfaction 92%."
       ]
     },
     {
-      "place": "Robert Half Inc.",
-      "start": "Jun 2023",
-      "end": "Sep 2025",
-      "position": "Frontend Developer",
+      "place": "Estée Lauder",
+      "start": "2023.5",
+      "end": "2025.9",
+      "position": "Full-Stack Developer",
       "description": [
-        "Maintained global official websites and mini programs for sub-brands including MAC Cosmetics and Bobbi Brown, developed mini program backend APIs and realized data interaction with Node.js. Took part in development of 5 core mini programs. The MAC Electronic Greeting Card Mini Program achieved peak DAU of 20000+. Solved key problems of voice upload and storage, and optimized mini program loading speed by 40%."
+        "Core Responsibilities: Maintained the global official website and mini program development for sub-brands (MAC, Bobbi Brown, Frédéric Malle, Kilian), including website migration, appointment campaigns, online engraving, points redemption and other projects, using Node.js to handle mini program back-end interfaces and data interaction.",
+        "Key Results: Participated in the development of 5 core mini programs; the MAC electronic greeting card mini program reached a peak daily active users of 20,000+, solved voice upload / validation / storage issues, and improved mini program loading speed by 40%."
       ]
     },
     {
-      "place": "Isoftstone Information Technology (Group) Co.,Ltd.",
-      "start": "Jul 2022",
-      "end": "Apr 2023",
-      "position": "Frontend Developer",
+      "place": "Seazen Holdings",
+      "start": "2022.1",
+      "end": "2023.4",
+      "position": "Full-Stack Developer",
       "description": [
-        "Developed real estate mini program based on Taro and integrated VR house-viewing function. Connected real estate data APIs with Node.js and built backend management platform with Vue+Element-UI. Improved backend configuration efficiency by 50%, increased mini program house-viewing rate by 30%, and boosted order intention conversion rate by 15% after VR function launched."
+        "Core Responsibilities: Built a Vue + Element-UI back-office management platform, developed Taro real estate mini programs, integrated VR house viewing functionality, and used Node.js to connect real estate data interfaces.",
+        "Back-end Responsibilities: Developed core business interfaces such as real estate listings and property details based on Java + SpringBoot, using MyBatis/MyBatis-Plus to operate MySQL; cached hot property data through Redis to optimize list pagination query performance; implemented conditional search, pagination, sorting, and multi-condition filtering; introduced Spring AOP for unified interface logging and exception handling, and used Swagger to generate interface documentation, ensuring stable front-end calls.",
+        "Key Results: Back-office configuration rate increased by 50%, mini program house viewing rate increased by 30%, and order intention conversion rate increased by 15% after the VR function went online."
       ]
     },
     {
-      "place": "Ping An Pay Technology Services Co., Ltd., Shanghai Branch",
-      "start": "Jul 2019",
-      "end": "Jan 2022",
-      "position": "Frontend Developer",
+      "place": "Ping An One Wallet Co., Ltd.",
+      "start": "2017.5",
+      "end": "2022.1",
+      "position": "Full-Stack Developer",
       "description": [
-        "Developed marketing H5, mini programs, PC portals and CMS systems, built front-end scaffolding and participated in requirement analysis and implementation. Customized unified front-end scaffolding and technical specifications, improved development efficiency by 40%. Developed two mini programs with DAU over 20000 and 2000 respectively, managed user points and card data via Node.js. Built no-code platform supporting over 400 activity pages including 150+ mini program pages, reduced repetitive development by 80%."
-      ]
-    },
-    {
-      "place": "Shanghai Guangyuan Labor Services Co., Ltd.",
-      "start": "Jun 2017",
-      "end": "Jun 2019",
-      "position": "Frontend Developer",
-      "description": [
-        "Completed business development with Vue stack, independently developed low-code platform and automatic image-cutting tools, which accelerated business operation efficiency by 50%."
+        "Core Responsibilities: Development of marketing H5, mini programs, PC portal websites, and CMS content management systems, front-end scaffold construction, business requirement review, and technical solution implementation.",
+        "Back-end Responsibilities: Responsible for Java backend interface development for major promotion flash sales, building services based on SpringBoot + MyBatis; used Redis to preload product inventory and implemented distributed locks to prevent overselling; used RabbitMQ for asynchronous order placement and peak shaving, and Nginx + Guava RateLimiter for multi-level rate limiting; adopted Redisson distributed locks, MySQL transactions + inventory pre-deduction; solved the high-concurrency cache breakdown problem for hot products, supporting ten-thousand-level QPS flash sale requests.",
+        "Key Results - Customized front-end scaffold, unified technical standards, and improved development efficiency by 40%.",
+        "Key Results - Developed the Jidongdui mini program (daily active users 20,000+) and the card collection mini program (daily active users 2K+), managing user points and card data through Node.js.",
+        "Key Results - Built a No-Code platform, supporting independent construction of 400+ campaign pages (including 150+ mini program pages) and reducing 80% of repetitive development."
       ]
     },
     {
       "place": "ENN Energy Services (Shanghai) Co., Ltd.",
-      "start": "Dec 2014",
-      "end": "Feb 2016",
-      "position": "Frontend Developer",
+      "start": "2014.12",
+      "end": "2017.3",
+      "position": "Front-End Developer",
       "description": [
-        "Responsible for front-end development of Energy Cloud Platform and large-screen visualization projects, implemented front-end and back-end separation architecture. Independently delivered Langfang Power Supply Station real-time data large-screen project with Three.js and Unit3D, optimized Node.js backend API response speed by 50%."
+        "Core Responsibilities: Front-end development of the Pan-Energy Cloud platform, implementation of large-screen visualization projects, and realization of front-end/back-end separation architecture.",
+        "Back-end Responsibilities: Developed appointment campaign-related interfaces based on Java + SpringBoot, implementing capabilities such as campaign registration, quota validation, and appointment cancellation; the project adopted a microservice architecture, used OpenFeign for remote calls between services, and integrated Nacos for service registration and discovery; cached campaign quotas through Redis to prevent overbooking; introduced Sentinel for service circuit breaking and degradation to ensure the stability of microservice calls, with unified exception handling.",
+        "Key Results: Independently completed the Langfang Power Station large-screen project (Three.js + Unit3D), realizing real-time data visualization; Node.js back-end interface response speed increased by 50%."
       ]
     },
     {
-      "place": "Shanghai Puxian Business Services Co., Ltd.",
-      "start": "Aug 2014",
-      "end": "Nov 2014",
-      "position": "Frontend Developer",
-      "description": [
-        "Developed web pages with jQuery and completed integration and debugging with Java JSP pages, mastered combined development of Java and jQuery."
-      ]
-    },
-    {
-      "place": "Shanghai Yutong Translation Co., Ltd.",
-      "start": "Jan 2012",
-      "end": "Sep 2012",
-      "position": "Frontend Developer",
-      "description": [
-        "Modified WordPress sites and created web pages with JavaScript, CSS and PHP according to designs. Skilled in PHP+JavaScript development, form building and MySQL database connection."
-      ]
-    },
-    {
-      "place": "China International Talent Development Center Co., Ltd. Shanghai Branch",
-      "start": "Jan 2011",
-      "end": "Apr 2011",
+      "place": "Shanghai Tianji Lite Advertising Information Co., Ltd.",
+      "start": "2007.11",
+      "end": "2014.4",
       "position": "East China Website Editor",
       "description": [
-        "Created web pages with JavaScript, Dreamweaver and Flash. In charge of digital product reviews, trade show reporting and distributor liaison, with solid ability of requirement collection and cross-department collaboration."
+        "Transferable Capabilities: Digital product review writing (logical expression), exhibition reporting (requirement capture), dealer communication (cross-department collaboration)."
       ]
     }
   ]
